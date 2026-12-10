@@ -1,3 +1,4 @@
+
 import { useEffect, useState } from "react";
 import "./App.css";
 
@@ -288,9 +289,24 @@ function App() {
             in one place.
           </p>
 
-          <p className="resume-note">
-            Resume PDF will be added here.
-          </p>
+          <div className="hero-buttons">
+            <a
+              href={`${import.meta.env.BASE_URL}resume.pdf`}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn btn-light"
+            >
+              View Resume ↗
+            </a>
+
+            <a
+              href={`${import.meta.env.BASE_URL}resume.pdf`}
+              download="Sri_Durga_Devi_Jinka_Resume.pdf"
+              className="btn btn-outline"
+            >
+              Download Resume ↓
+            </a>
+          </div>
         </section>
 
         {/* CONTACT SECTION */}
