@@ -1,9 +1,9 @@
-
 import { useEffect, useState } from "react";
 import "./App.css";
 
 const titles = [
   "Innovative Data Analyst",
+  "Business Analysis",
   "Python Developer",
   "Creative Thinker",
 ];
@@ -155,6 +155,41 @@ function App() {
             </div>
           </div>
 
+          {/* BUSINESS ANALYST SKILLS */}
+          <h3 className="subheading">Business Analysis Skills</h3>
+
+          <div className="skills-grid">
+            <div className="skill-card">
+              <h4>Requirement Analysis</h4>
+              <p>Requirement Gathering, Requirement Analysis</p>
+            </div>
+
+            <div className="skill-card">
+              <h4>Business Process Analysis</h4>
+              <p>Process Understanding, Process Improvement</p>
+            </div>
+
+            <div className="skill-card">
+              <h4>Business Intelligence</h4>
+              <p>KPI Analysis, Business Reporting</p>
+            </div>
+
+            <div className="skill-card">
+              <h4>Stakeholder Communication</h4>
+              <p>Communication, Requirement Documentation</p>
+            </div>
+
+            <div className="skill-card">
+              <h4>Decision Making</h4>
+              <p>Data-Driven Decision Making, Problem Solving</p>
+            </div>
+
+            <div className="skill-card">
+              <h4>Analytical Thinking</h4>
+              <p>Trend Analysis, Critical Thinking</p>
+            </div>
+          </div>
+
           <h3 className="subheading">Soft Skills</h3>
 
           <div className="soft-skills">
@@ -251,6 +286,21 @@ function App() {
           <p className="section-label">05 / ACHIEVEMENTS</p>
           <h2>Certifications & Achievements<span>.</span></h2>
 
+          {/* DATA ANALYTICS COURSE DESCRIPTION */}
+          <div className="course-description">
+            <h3 className="subheading">Data Analytics Training</h3>
+
+            <p className="about-text">
+              Successfully completed a Data Analytics course at Innomatics
+              Research Labs from July to November 2026. Gained practical
+              knowledge of data analysis, data cleaning, data visualization,
+              and extracting meaningful insights from data. Developed
+              hands-on experience working with analytical tools and applying
+              data-driven approaches to solve real-world problems.
+            </p>
+          </div>
+
+          {/* CERTIFICATION LIST */}
           <div className="cert-list">
             <p>
               Python Silver Badge
