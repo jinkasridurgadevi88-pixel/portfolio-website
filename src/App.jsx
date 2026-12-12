@@ -149,60 +149,35 @@ function App() {
               <p>Advanced Statistics</p>
             </div>
 
+            {/* BUSINESS ANALYSIS */}
             <div className="skill-card">
-              <h3>Business Requirements Documentation</h3>
-              <p>BRD</p>
+              <h4>Business Analysis</h4>
+              <p>BRD (Business Requirements Documentation)</p>
             </div>
 
+            {/* ANALYTICAL THINKING */}
+            <div className="skill-card">
+              <h4>Analytical Thinking</h4>
+              <p>Critical Thinking, Problem Analysis</p>
+            </div>
+
+            {/* TOOLS */}
             <div className="skill-card">
               <h4>Tools</h4>
               <p>VS Code, Git, GitHub</p>
             </div>
           </div>
 
-          {/* BUSINESS ANALYST SKILLS */}
-          <h3 className="subheading">Business Analysis Skills</h3>
-
-          <div className="skills-grid">
-            <div className="skill-card">
-              <h4>Requirement Analysis</h4>
-              <p>Requirement Gathering, Requirement Analysis</p>
-            </div>
-
-            <div className="skill-card">
-              <h4>Business Process Analysis</h4>
-              <p>Process Understanding, Process Improvement</p>
-            </div>
-
-            <div className="skill-card">
-              <h4>Business Intelligence</h4>
-              <p>KPI Analysis, Business Reporting</p>
-            </div>
-
-            <div className="skill-card">
-              <h4>Stakeholder Communication</h4>
-              <p>Communication, Requirement Documentation</p>
-            </div>
-
-            <div className="skill-card">
-              <h4>Decision Making</h4>
-              <p>Data-Driven Decision Making, Problem Solving</p>
-            </div>
-
-            <div className="skill-card">
-              <h4>Analytical Thinking</h4>
-              <p>Trend Analysis, Critical Thinking</p>
-            </div>
-          </div>
-
+          {/* SOFT SKILLS */}
           <h3 className="subheading">Soft Skills</h3>
 
           <div className="soft-skills">
             {[
-              "Analytical Thinking",
               "Team Collaboration",
+              "Adaptability",
               "Communication",
               "Problem Solving",
+              "Attention to detail",
             ].map((skill) => (
               <span key={skill}>{skill}</span>
             ))}
