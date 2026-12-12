@@ -3,7 +3,7 @@ import "./App.css";
 
 const titles = [
   "Innovative Data Analyst",
-  "Business Analysis",
+  "Business Analyst",
   "Python Developer",
   "Creative Thinker",
 ];
@@ -147,6 +147,11 @@ function App() {
             <div className="skill-card">
               <h4>Statistics</h4>
               <p>Advanced Statistics</p>
+            </div>
+
+            <div className="skill-card">
+              <h3>Business Requirements Documentation</h3>
+              <p>BRD</p>
             </div>
 
             <div className="skill-card">
