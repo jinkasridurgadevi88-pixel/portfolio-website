@@ -1,3 +1,4 @@
+
 import { useEffect, useState } from "react";
 import "./App.css";
 
@@ -234,23 +235,25 @@ function App() {
             {/* PROJECT 02 */}
             <article className="project-card">
               <p className="project-number">PROJECT 02</p>
-              <h3>SQL Agent</h3>
+              <h3>Supply Chain Operations & Logistics Performance Analytics</h3>
 
               <p className="project-description">
-                Developed an interactive application that converts supported
-                English questions into SQL queries using predefined rules.
-                Integrated MySQL and displayed query results in Streamlit.
+                Analyzed 180,519 supply chain records using Python, SQL,
+                and Power BI to evaluate sales performance, shipping
+                operations, delivery delays, and logistics efficiency
+                through an interactive dashboard.
               </p>
 
               <div className="project-tags">
                 <span>Python</span>
+                <span>Pandas</span>
                 <span>MySQL</span>
-                <span>SQLAlchemy</span>
-                <span>Streamlit</span>
+                <span>Power BI</span>
+                <span>Data Analysis</span>
               </div>
 
               <a
-                href="https://github.com/jinkasridurgadevi88-pixel/sql-agent"
+                href="https://github.com/jinkasridurgadevi88-pixel/Supply-Chain-Operations-Analytics"
                 target="_blank"
                 rel="noreferrer"
                 className="project-link"
@@ -381,3 +384,4 @@ function App() {
 }
 
 export default App;
+
